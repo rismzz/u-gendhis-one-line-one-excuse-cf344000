@@ -85,3 +85,8 @@ tapi punchline lebih lemah dari A.
 2. Submit oleh agen utama setelah verifikasi independen, SEBELUM
    blind r1 cutoff 6 Des 18:20 WIB agar masuk ronde 1 (kalau tidak,
    ronde berikut / final 7 Des 10:20 WIB).
+
+## SUBMITTED — 2026-12-06 ~10:4x WIB (main agent)
+- Submission 01a2496b-2913-7659-979b-4ad94d9634f0, stage submitted (accepted for checking).
+- Bundle v1 sha256 1d8f324f, kit check 14/14 (reproduces 57.8%, priced 2 rows). Sessions: builder d216edd6 + coordinator 1b95cc07.
+- Commit HEAD fab8f29 = remote HEAD.
