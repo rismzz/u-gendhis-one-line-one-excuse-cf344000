@@ -54,8 +54,11 @@ tapi punchline lebih lemah dari A.
 ## Repo — TERVERIFIKASI
 
 - Repo: https://github.com/rismzz/u-gendhis-one-line-one-excuse-cf344000
-- Commit: 09ed0102acb3cd7cdc9539feeb20b9d7cfc26e58 = remote HEAD
-  (verifikasi: git ls-remote origin HEAD sama persis).
+- Commit kode: 09ed0102acb3cd7cdc9539feeb20b9d7cfc26e58
+- Commit STATUS.md: 6cecb30a2d8ce64f19eafce121a25762ed179bda
+  (= remote HEAD saat verifikasi; HEAD final setelah commit
+  pencatatan ini dilaporkan builder ke agen utama dan
+  diverifikasi ulang sebelum bundle).
 - PUBLIC, About terverifikasi: homepage
   https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000
   + topic makefun.
